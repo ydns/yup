@@ -1,0 +1,2 @@
+# /etc/cron.d/yup
+*/5 * * * * yup /usr/bin/flock -n /var/log/yup/yup.lock /usr/local/bin/yup -config /etc/yup/yup.conf -log-level error

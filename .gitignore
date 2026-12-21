@@ -1,0 +1,7 @@
+/yup
+/yup.exe
+/dist/
+
+*.key
+*.conf
+/release/

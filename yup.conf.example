@@ -1,0 +1,12 @@
+# yup - YDNS dynamic DNS
+host = home.ydns.io
+# host = vpn.ydns.io
+api = v2
+ip = both
+key-file = yup.key
+
+# Only for API v1
+# username = legacy-user
+
+log-level = info
+# log-file = /var/log/yup/yup.log

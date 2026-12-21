@@ -1,0 +1,11 @@
+[Unit]
+Description=Run yup every five minutes
+
+[Timer]
+OnBootSec=1min
+OnUnitInactiveSec=5min
+AccuracySec=10s
+Unit=yup.service
+
+[Install]
+WantedBy=timers.target

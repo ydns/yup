@@ -1,0 +1,17 @@
+[Unit]
+Description=yup - YDNS dynamic DNS update
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=yup
+Group=yup
+ExecStart=/usr/local/bin/yup -config /etc/yup/yup.conf
+LogsDirectory=yup
+LogsDirectoryMode=0750
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
